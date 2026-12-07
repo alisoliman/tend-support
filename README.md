@@ -6,6 +6,7 @@ For help, bug reports, or privacy questions, email [me@solimanali.com](mailto:me
 
 ## Common questions
 
+- **Purchases:** The App Store handles the free trial and one-time lifetime purchase. To regain access on a device, use **Restore purchases** with the same Apple Account. Restoring a purchase restores access; it does not restore habit data.
 - **Reminders:** Turn on the reminder in Tend and allow notifications for Tend in iPhone Settings. Quiet hours and vacation settings can affect reminders.
 - **Widgets:** Add a Tend widget from the iPhone widget gallery. The app and its widgets share the habit data stored on your iPhone.
 - **Moving to another iPhone:** Tend does not currently sync habits between devices through iCloud. An export is a record of your entries; Tend does not currently offer an import or restore feature.

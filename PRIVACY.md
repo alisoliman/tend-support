@@ -10,6 +10,10 @@ Tend stores the habits and entries you create on your iPhone, including habit na
 
 Tend does not send your habit data to a developer-operated server. The app contains no advertising, analytics or third-party crash-reporting SDKs and does not track you across other companies' apps or websites. Apple may process diagnostics according to your device settings and [Apple's privacy policy](https://www.apple.com/legal/privacy/).
 
+## Purchases and trial
+
+Apple processes the free trial, lifetime purchase and purchase restoration through the App Store. Apple handles Apple Account, device and transaction information under [Apple's privacy policy](https://www.apple.com/legal/privacy/). Tend checks verified transaction information to determine access and shares an access status with its widgets on the device. The developer does not receive your payment card or other payment details. Restoring a purchase restores access, not habit data.
+
 ## Notifications and motion
 
 With your permission, Tend schedules local notifications for habit reminders. These may show a habit name on your screen. You can change reminder settings in Tend or notification permission in iPhone Settings.
