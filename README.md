@@ -2,7 +2,7 @@
 
 Tend is a small habit tracker for iPhone, maintained by Ali Soliman.
 
-For help, bug reports, or privacy questions, email [me@solimanali.com](mailto:me@solimanali.com). Please include your iPhone model, iOS version, what you were trying to do, and what happened. Do not send sensitive habit details or screenshots unless you are comfortable sharing them.
+For help, bug reports, or privacy questions, email [hello@solimanali.com](mailto:hello@solimanali.com). Please include your iPhone model, iOS version, what you were trying to do, and what happened. Do not send sensitive habit details or screenshots unless you are comfortable sharing them.
 
 ## Common questions
 

@@ -28,4 +28,4 @@ Habit data stays on your device until removed. Archiving a habit keeps its histo
 
 ## Contact
 
-For support or privacy questions, email [me@solimanali.com](mailto:me@solimanali.com). If you contact support, the information you choose to include will be used to respond to your request. Please avoid sending sensitive habit details unless needed.
+For support or privacy questions, email [hello@solimanali.com](mailto:hello@solimanali.com). If you contact support, the information you choose to include will be used to respond to your request. Please avoid sending sensitive habit details unless needed.
